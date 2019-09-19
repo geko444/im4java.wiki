@@ -33,8 +33,7 @@ Advantages of im4java: the interface of the IM commandline is quite stable, so y
 	    -sigmoidal-contrast 20 -> .sigmoidalContrast(20.)
 	    -append                -> .append()
 	    +append                -> .p_append()
-```Welcome to the im4java wiki!
-
+```
 
 - you can pipe input to and from ImageMagick commands
 

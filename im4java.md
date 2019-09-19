@@ -1,5 +1,3 @@
-# im4java
-
 The current version of im4java is 1.4.0
 
 ## Introduction
